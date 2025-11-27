@@ -23,15 +23,9 @@
 
 ---
 
-## Folder Structure
-
-/Backend → .NET 9 Minimal API backend
-/Frontend → Angular frontend project
-
-
 ##Usage
 
-Register a new user
-Login to get a JWT token
-Use the token to access protected endpoints (books and quotes)
-Add, edit, or delete books and quotes from the Angular frontend
+- Register a new user
+- Login to get a JWT token
+- Use the token to access protected endpoints (books and quotes)
+- Add, edit, or delete books and quotes from the Angular frontend
