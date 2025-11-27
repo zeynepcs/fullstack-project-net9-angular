@@ -1,0 +1,60 @@
+# -------------------------
+# .NET / Visual Studio
+# -------------------------
+bin/
+obj/
+project.lock.json
+project.fragment.lock.json
+*.csproj.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.cache
+*.dll
+*.pdb
+*.mdb
+*.log
+
+# .NET publish output
+publish/
+**/publish/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Visual Studio folders
+.vs/
+Generated\ Files/
+
+# -------------------------
+# Angular / Node
+# -------------------------
+# Node modules
+node_modules/
+**/node_modules/
+
+# Angular build output
+dist/
+**/dist/
+
+# Angular cache
+.angular/
+.angular/cache/
+
+# Environment files
+*.env
+.env*
+
+# -------------------------
+# OS / Editor
+# -------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local DB files
+zc-backend/Fullstack.Api/app.db
+zc-backend/Fullstack.Api/*.sqbpro
+
